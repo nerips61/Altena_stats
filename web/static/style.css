@@ -545,6 +545,7 @@ header h1 {
 }
 
 .overview-block[data-group-id="eschville"] .overview-compact-grid .summary-card-sm,
+.overview-block[data-group-id="members_2027"] .overview-compact-grid .summary-card-sm,
 .overview-block[data-group-id="levant_commons"] .overview-compact-grid .summary-card-sm,
 .overview-block[data-group-id="production_marin_midi"] .overview-compact-grid .summary-card-sm {
   min-width: 0;
